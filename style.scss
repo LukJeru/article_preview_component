@@ -1,0 +1,204 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: "Manrope", sans-serif;
+  background-color: #ECF2F8;
+}
+
+img {
+  max-width: 100%;
+}
+
+
+//Typography
+
+%text-preset-1 {
+  font-size: 1.25rem;
+  line-height: 130%;
+  letter-spacing: 0.25px;
+  font-weight: bold;
+}
+
+%text-preset-2 {
+  font-size: 0.8125rem;
+  line-height: 140%;
+  letter-spacing: 0.12%;
+}
+
+%text-preset-3 {
+  font-size: 0.8125rem;
+  line-height: 4%;
+  letter-spacing: 25%;
+}
+
+
+//Colors
+$white: #FFFFFF;
+$Grey-900: #48556A;
+$Grey-500: #6E8098;
+$Grey-400: #9DAEC2;
+$Grey-200: #ECF2F8;
+
+
+.content {
+  margin-top: 4rem;
+  margin-bottom: 4rem;
+  display: flex;
+  flex-direction: column;
+  width: 80%;
+  background-color: white;
+  border-radius: 10px;
+  min-width: 327px;
+}
+
+#hero-image{
+    img {
+      border-top-left-radius: 10px;
+      border-top-right-radius: 10px;
+      width: 100%;
+    }
+  }
+
+#text {
+  padding: 2rem;
+  padding-bottom: 0;
+  h1 {
+    @extend %text-preset-1;
+    color: $Grey-900;
+  }
+
+  p {
+    @extend %text-preset-2;
+    color: $Grey-500;
+  }
+}
+
+.michelle {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-top: 3rem;
+
+  img {
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 50%;
+  }
+
+  #left-side {
+    display: flex;
+    gap: 1rem;
+
+    #avatar-text {
+      display: flex;
+      flex-direction: column;
+    }
+  }
+
+  b {
+    color: $Grey-900;
+    @extend %text-preset-2;
+    font-weight: bold;
+  }
+
+  p {
+    @extend %text-preset-2;
+    color: $Grey-400;
+    position: relative;
+    bottom: .8rem;
+  }
+
+  #share-icon {
+    height: 2rem;
+    width: 2rem;
+    border-radius: 50%;
+    background-color: $Grey-200;
+    border: 1px solid $Grey-200;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    img {
+      width: 1rem;
+      height: auto;
+    }
+  }
+}
+
+.social-links {
+  background-color: $Grey-900;
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+
+  .social-links-content {
+    display: flex;
+    flex-direction: row;
+    margin: 1rem 2rem;
+    gap: 1.5rem;
+    justify-content: space-between;
+    align-items: center;
+
+    .social-icons {
+     display: flex;
+     gap: 1rem;
+    }
+
+    #share-icon {
+      height: 2rem;
+      width: 2rem;
+      border-radius: 50%;
+      background-color: $Grey-500;
+      border: 1px solid $Grey-500;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      img {
+        width: 1rem;
+        height: auto;
+        filter: brightness(0) invert(1);
+
+      }
+    }
+  }
+
+  p {
+    @extend %text-preset-3;
+    color: $Grey-400;
+  }
+
+  .icon {
+    color: white;
+    width: 1.25rem;
+    height: 1.25rem;
+  }
+}
+
+.hidden {
+  display: none;
+}
+
+footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 80%;
+  text-align: center;
+  margin: 0 auto;
+  position: relative;
+  bottom: 1rem;
+}
