@@ -1,0 +1,169 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap");
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: "Manrope", sans-serif;
+  background-color: #ECF2F8;
+}
+
+img {
+  max-width: 100%;
+}
+
+#text h1 {
+  font-size: 1.25rem;
+  line-height: 130%;
+  letter-spacing: 0.25px;
+  font-weight: bold;
+}
+
+.michelle p, .michelle b, #text p {
+  font-size: 0.8125rem;
+  line-height: 140%;
+  letter-spacing: 0.12%;
+}
+
+.social-links p {
+  font-size: 0.8125rem;
+  line-height: 4%;
+  letter-spacing: 25%;
+}
+
+.content {
+  margin-top: 4rem;
+  margin-bottom: 4rem;
+  display: flex;
+  flex-direction: column;
+  width: 80%;
+  background-color: white;
+  border-radius: 10px;
+  min-width: 327px;
+}
+
+#hero-image img {
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+  width: 100%;
+}
+
+#text {
+  padding: 2rem;
+  padding-bottom: 0;
+}
+#text h1 {
+  color: #48556A;
+}
+#text p {
+  color: #6E8098;
+}
+
+.michelle {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-top: 3rem;
+}
+.michelle img {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+}
+.michelle #left-side {
+  display: flex;
+  gap: 1rem;
+}
+.michelle #left-side #avatar-text {
+  display: flex;
+  flex-direction: column;
+}
+.michelle b {
+  color: #48556A;
+  font-weight: bold;
+}
+.michelle p {
+  color: #9DAEC2;
+  position: relative;
+  bottom: 0.8rem;
+}
+.michelle #share-icon {
+  height: 2rem;
+  width: 2rem;
+  border-radius: 50%;
+  background-color: #ECF2F8;
+  border: 1px solid #ECF2F8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.michelle #share-icon img {
+  width: 1rem;
+  height: auto;
+}
+
+.social-links {
+  background-color: #48556A;
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+.social-links .social-links-content {
+  display: flex;
+  flex-direction: row;
+  margin: 1rem 2rem;
+  gap: 1.5rem;
+  justify-content: space-between;
+  align-items: center;
+}
+.social-links .social-links-content .social-icons {
+  display: flex;
+  gap: 1rem;
+}
+.social-links .social-links-content #share-icon {
+  height: 2rem;
+  width: 2rem;
+  border-radius: 50%;
+  background-color: #6E8098;
+  border: 1px solid #6E8098;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.social-links .social-links-content #share-icon img {
+  width: 1rem;
+  height: auto;
+  filter: brightness(0) invert(1);
+}
+.social-links p {
+  color: #9DAEC2;
+}
+.social-links .icon {
+  color: white;
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.hidden {
+  display: none;
+}
+
+footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 80%;
+  text-align: center;
+  margin: 0 auto;
+  position: relative;
+  bottom: 1rem;
+}/*# sourceMappingURL=style.css.map */

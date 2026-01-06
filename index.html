@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
-
+  <link rel="stylesheet" href="style.css">
   <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
 
   <title>Frontend Mentor | Article preview component</title>
 </head>
 <body>
-  <main>
+  <main class="content">
     <div id="hero-image">
       <img src="images/drawers.jpg" alt="drawers">
     </div>
@@ -23,18 +23,37 @@
       it felt slightly bare and uninviting. I’ve got some simple tips
       to help you make any room feel complete.
     </p>
-    <div id="michelle">
-      <img src="images/avatar-michelle.jpg" alt="avatar">
-      <b>Michelle Appleton</b>
-      <p>28 Jun 2020</p>
-      <img src="images/icon-share.svg" alt="share-icon">
+    <div class="michelle">
+      <div id="left-side">
+        <img src="images/avatar-michelle.jpg" alt="avatar">
+        <div id="avatar-text">
+          <b>Michelle Appleton</b>
+          <p>28 Jun 2020</p>
+        </div>
+      </div>
+      <div id="share-icon">
+        <img src="images/icon-share.svg" alt="share-icon">
+      </div>
     </div>
   </section>
+    <section class="social-links hidden">
+      <div class="social-links-content">
+        <p>SHARE</p>
+        <div class="social-icons">
+          <img src="images/icon-facebook.svg" alt="facebook" class="icon">
+          <img src="images/icon-twitter.svg" alt="twitter" class="icon">
+          <img src="images/icon-pinterest.svg" alt="pinterest" class="icon">
+        </div>
+        <div id="share-icon">
+          <img src="images/icon-share.svg" alt="share-icon">
+        </div>
+      </div>
+    </section>
   </main>
   <footer>
     <div class="attribution">
       Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>.
-      Coded by <a href="#">Your Name Here</a>.
+      Coded by <a href="#">LukJeru</a>.
     </div>
   </footer>
 </body>
